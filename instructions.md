@@ -1,6 +1,9 @@
 **After downloading**
 1. Run docker compose and use API
 
+**important**
+* _U can connect API on 3000 port_
+
 **How to use API**
 1. Login. 
 * /api/login 
